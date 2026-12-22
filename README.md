@@ -2,6 +2,12 @@
 
 Proposta de site para a **Somma Bucomaxilofacial & DTM**, criada no repositório `rafaelformss-blip/SITEODONTOLOGIA`.
 
+## Acessar a prévia
+
+- [Site publicado](https://somma-bucomaxilo.onrender.com).
+- [Visualização responsiva para revisão](https://somma-bucomaxilo.onrender.com/preview.html).
+- [Entrega e verificações realizadas](docs/ENTREGA.md).
+
 ## Direção
 
 Uma apresentação editorial em marfim, petróleo e turquesa, com a marca pública da Somma, retratos reais das especialistas e uma imagem de abertura ilustrativa criada para esta proposta. Tipografia Manrope + Cormorant Garamond, contraste entre espaços abertos e seções em verde profundo, desenho vetorial da face e movimento discreto.
@@ -32,9 +38,10 @@ Os arquivos de produção ficam em `dist/`. Toda imagem e fonte usada no site é
 - Build command: `npm ci && npm run build`.
 - Publish directory: `dist`.
 - Não requer banco de dados, servidor persistente nem variáveis secretas.
-- A implantação automática deve acompanhar os commits de `main` quando a integração Git do Render estiver conectada ao repositório.
+- Workspace: **rafael's workspace**.
+- Implantação automática habilitada para os commits de `main`; uma atualização pelo GitHub foi acompanhada até o estado `live`.
 
-O endereço publicado e o estado da implantação são registrados em `docs/ENTREGA.md` depois da verificação no Render.
+O site foi publicado e verificado no Render. As verificações realizadas e seus limites estão registrados em `docs/ENTREGA.md`.
 
 ## O que funciona
 
