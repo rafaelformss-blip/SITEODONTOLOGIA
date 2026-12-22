@@ -21,7 +21,7 @@ CEPs, horários e convênios não foram incluídos por falta de uma base consist
 
 | Arquivo servido | Origem e uso |
 | --- | --- |
-| `public/images/somma-wordmark.webp` | Marca publicada em https://ugc.production.linktr.ee/416d145f-ef77-48e3-a2bd-44f399a3174e_image.png . Conversão para WebP para reduzir transferência. O enquadramento do cabeçalho é feito em CSS. |
+| `public/images/somma-wordmark-clean.webp` | Marca publicada em https://ugc.production.linktr.ee/416d145f-ef77-48e3-a2bd-44f399a3174e_image.png . Tratamento assistido por IA para retirar o fundo de papel e isolar o lettering, preservando a referência visual. Conversão para WebP com transparência para reduzir transferência. A marca original permanece em `somma-wordmark.webp` para referência. |
 | `public/images/dra-amanda-lustosa.webp` | Retrato público do perfil profissional: https://s3-sa-east-1.amazonaws.com/doctoralia.com.br/doctor/1cda5e/1cda5eeda345da7ffd9ee1208a16b0f7_large.jpg . Conversão para WebP, sem geração ou substituição de identidade. |
 | `public/images/dra-ana-paula-marinho-lopes.webp` | Retrato público do perfil profissional: https://s3-sa-east-1.amazonaws.com/doctoralia.com.br/doctor/e120c7/e120c7b35435ecfe2ce91971468843d7_large.jpg . Conversão para WebP, sem geração ou substituição de identidade. |
 | `public/images/hero-wellbeing.webp` e `hero-wellbeing-mobile.webp` | Fotografia editorial ilustrativa criada por IA especificamente para o conceito. Não representa paciente, médica, instalação, depoimento ou resultado. A natureza ilustrativa aparece na legenda, no texto alternativo e nos créditos acessíveis. |
